@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>disable</Nullable>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>AiCharacterChat</AssemblyName>
+    <RootNamespace>AiCharacterChat</RootNamespace>
+    <ApplicationManifest></ApplicationManifest>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+</Project>
